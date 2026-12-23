@@ -19,15 +19,23 @@ I’m using this repository to grow from Java fundamentals into a confident, wel
 
 ## Current examples
 
-Standalone programs in [`examples/`](examples/):
+Standalone beginner programs in [`examples/`](examples/):
 
 | Program | Concepts practiced |
 | --- | --- |
-| `HelloWorld` | Java application entry point and console output |
-| `EvenOdd` | User input, conditionals, and remainder operator |
+| `HelloWorld` | Java entry point and console output |
+| `EvenOdd` | User input, conditionals, and the remainder operator |
 | `Factorial` | Loops, validation, and numeric types |
 | `MultiplicationTable` | Loops and arithmetic |
 | `SimpleCalculator` | User input, `switch`, arithmetic, and edge cases |
+| `LeapYear` | Boolean logic and calendar rules |
+| `PrimeNumber` | Loops, conditionals, divisors, and early exit |
+| `Fibonacci` | Sequence generation and loop state |
+| `ReverseString` | String input and `StringBuilder` |
+| `ArrayAverage` | Arrays, loops, totals, and averages |
+| `LargestNumber` | Comparisons and finding a maximum |
+| `NumberGuessingGame` | Random numbers, loops, and user feedback |
+| `PalindromeChecker` | String manipulation and equality checks |
 
 ## Run a program
 
@@ -38,13 +46,14 @@ javac examples/HelloWorld.java
 java -cp examples HelloWorld
 ```
 
-Replace `HelloWorld` with another class name, such as `EvenOdd`. Input-based examples prompt in the terminal.
+Replace `HelloWorld` with another class name, such as `LeapYear`. Input-based examples prompt in the terminal.
 
-## How I practice
+## Practice suggestions
 
-1. Understand the problem and write a small solution.
-2. Test normal cases, boundary cases, and invalid input.
-3. Refactor for clarity and explain the key idea in the code or commit.
-4. Add tests and documentation as each project grows.
+- Refactor the examples to handle invalid input gracefully.
+- Add test cases for boundary values and unusual inputs.
+- Modify the calculator to support repeated operations.
+- Replace arrays with collections in the array average example.
+- Turn the guessing game into a reusable class with a method-based design.
 
 This repository will evolve as I learn. The focus is consistent progress, solid fundamentals, and code I can confidently explain—not just checking off topics.
