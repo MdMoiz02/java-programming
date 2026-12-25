@@ -36,6 +36,9 @@ Standalone beginner programs in [`examples/`](examples/):
 | `LargestNumber` | Comparisons and finding a maximum |
 | `NumberGuessingGame` | Random numbers, loops, and user feedback |
 | `PalindromeChecker` | String manipulation and equality checks |
+| `ArmstrongNumber` | Digit extraction, loops, and exponentiation |
+| `DigitSum` | Integer parsing, loops, modulo, and arithmetic |
+| `VowelCounter` | String traversal, character checks, and counters |
 
 ## Run a program
 
