@@ -39,6 +39,9 @@ Standalone beginner programs in [`examples/`](examples/):
 | `ArmstrongNumber` | Digit extraction, loops, and exponentiation |
 | `DigitSum` | Integer parsing, loops, modulo, and arithmetic |
 | `VowelCounter` | String traversal, character checks, and counters |
+| `GcdLcm` | Euclidean algorithm, modulo, and arithmetic |
+| `WordCounter` | String trimming, regular expressions, and arrays |
+| `SumOfNaturalNumbers` | Input validation and arithmetic formulas |
 
 ## Run a program
 
