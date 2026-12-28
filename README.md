@@ -43,6 +43,10 @@ Standalone beginner programs in [`examples/`](examples/):
 | `WordCounter` | String trimming, regular expressions, and arrays |
 | `SumOfNaturalNumbers` | Input validation and arithmetic formulas |
 
+## Legacy applet examples
+
+The [`examples/applets/`](examples/applets/) directory contains three AWT applets that demonstrate applet lifecycle methods, event handling, and mouse interaction. Java applets are obsolete: modern browsers do not run them, and JDK 11 and later do not include `appletviewer`. These examples are for learning the legacy API and require JDK 8 to run.
+
 ## Run a program
 
 Install a JDK, then compile and run a program from the repository root:
@@ -53,6 +57,16 @@ java -cp examples HelloWorld
 ```
 
 Replace `HelloWorld` with another class name, such as `LeapYear`. Input-based examples prompt in the terminal.
+
+To run an applet example, use JDK 8:
+
+```sh
+cd examples/applets
+javac *.java
+appletviewer welcome.html
+```
+
+See [`examples/applets/README.md`](examples/applets/README.md) for all examples and launch pages.
 
 ## Practice suggestions
 
