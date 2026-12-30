@@ -42,6 +42,9 @@ Standalone beginner programs in [`examples/`](examples/):
 | `GcdLcm` | Euclidean algorithm, modulo, and arithmetic |
 | `WordCounter` | String trimming, regular expressions, and arrays |
 | `SumOfNaturalNumbers` | Input validation and arithmetic formulas |
+| `StudentConstructor` | Parameterized constructors, fields, and instance methods |
+| `ConstructorOverloading` | No-argument and overloaded constructors, plus constructor chaining |
+| `CopyConstructor` | Copy constructors and creating a separate object from an existing one |
 
 ## Legacy applet examples
 
