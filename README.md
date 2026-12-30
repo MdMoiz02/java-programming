@@ -45,6 +45,9 @@ Standalone beginner programs in [`examples/`](examples/):
 | `StudentConstructor` | Parameterized constructors, fields, and instance methods |
 | `ConstructorOverloading` | No-argument and overloaded constructors, plus constructor chaining |
 | `CopyConstructor` | Copy constructors and creating a separate object from an existing one |
+| `StringMethodsDemo` | Common `String` methods, including `length`, `substring`, and `indexOf` |
+| `StringComparison` | String equality, case-insensitive comparison, and ordering |
+| `AnagramChecker` | String normalization and character-array sorting |
 
 ## Legacy applet examples
 
