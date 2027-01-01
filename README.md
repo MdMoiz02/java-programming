@@ -53,6 +53,10 @@ Standalone beginner programs in [`examples/`](examples/):
 
 The [`examples/applets/`](examples/applets/) directory contains three AWT applets that demonstrate applet lifecycle methods, event handling, and mouse interaction. Java applets are obsolete: modern browsers do not run them, and JDK 11 and later do not include `appletviewer`. These examples are for learning the legacy API and require JDK 8 to run.
 
+## Polymorphism examples
+
+The [`examples/polymorphism/`](examples/polymorphism/) directory demonstrates runtime polymorphism through inheritance and interfaces, plus compile-time polymorphism through method overloading. See its README for concepts and run commands.
+
 ## Run a program
 
 Install a JDK, then compile and run a program from the repository root:
