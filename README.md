@@ -57,6 +57,10 @@ The [`examples/applets/`](examples/applets/) directory contains three AWT applet
 
 The [`examples/polymorphism/`](examples/polymorphism/) directory demonstrates runtime polymorphism through inheritance and interfaces, plus compile-time polymorphism through method overloading. See its README for concepts and run commands.
 
+## Method overriding examples
+
+The [`examples/overriding/`](examples/overriding/) directory contains focused programs for basic method overriding, extending a parent implementation with `super`, and covariant return types. See its README for overriding rules and run commands.
+
 ## Run a program
 
 Install a JDK, then compile and run a program from the repository root:
